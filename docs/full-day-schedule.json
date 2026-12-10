@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10 02:00:32",
+  "updated": "2026-12-10 14:00:35",
   "trainNumbers": {
     "702": {
       "route": "Rīga - Daugavpils",
@@ -153,8 +153,8 @@
         }
       ]
     },
-    "706": {
-      "route": "Rīga - Krāslava",
+    "708": {
+      "route": "Rīga - Indra",
       "schedule": [
         {
           "station": "Rīga",
@@ -186,7 +186,11 @@
         },
         {
           "station": "Krāslava",
-          "arrival": "19:49"
+          "departure": "19:50"
+        },
+        {
+          "station": "Indra",
+          "arrival": "20:09"
         }
       ]
     },
@@ -18134,7 +18138,7 @@
       ]
     },
     "6509": {
-      "route": "Rīga - Sloka",
+      "route": "Rīga - Tukums 2",
       "schedule": [
         {
           "station": "Rīga",
@@ -18210,7 +18214,31 @@
         },
         {
           "station": "Sloka",
-          "arrival": "10:20"
+          "departure": "10:21"
+        },
+        {
+          "station": "Kūdra",
+          "departure": "10:26"
+        },
+        {
+          "station": "Ķemeri",
+          "departure": "10:32"
+        },
+        {
+          "station": "Smārde",
+          "departure": "10:39"
+        },
+        {
+          "station": "Milzkalne",
+          "departure": "10:44"
+        },
+        {
+          "station": "Tukums 1",
+          "departure": "10:49"
+        },
+        {
+          "station": "Tukums 2",
+          "arrival": "10:53"
         }
       ]
     },
@@ -18280,7 +18308,7 @@
       ]
     },
     "6511": {
-      "route": "Rīga - Sloka",
+      "route": "Rīga - Ķemeri",
       "schedule": [
         {
           "station": "Rīga",
@@ -18356,7 +18384,15 @@
         },
         {
           "station": "Sloka",
-          "arrival": "11:20"
+          "departure": "11:21"
+        },
+        {
+          "station": "Kūdra",
+          "departure": "11:26"
+        },
+        {
+          "station": "Ķemeri",
+          "arrival": "11:30"
         }
       ]
     },
@@ -18466,7 +18502,7 @@
       ]
     },
     "6513": {
-      "route": "Rīga - Sloka",
+      "route": "Rīga - Tukums 2",
       "schedule": [
         {
           "station": "Rīga",
@@ -18542,7 +18578,31 @@
         },
         {
           "station": "Sloka",
-          "arrival": "12:20"
+          "departure": "12:21"
+        },
+        {
+          "station": "Kūdra",
+          "departure": "12:26"
+        },
+        {
+          "station": "Ķemeri",
+          "departure": "12:32"
+        },
+        {
+          "station": "Smārde",
+          "departure": "12:39"
+        },
+        {
+          "station": "Milzkalne",
+          "departure": "12:44"
+        },
+        {
+          "station": "Tukums 1",
+          "departure": "12:49"
+        },
+        {
+          "station": "Tukums 2",
+          "arrival": "12:53"
         }
       ]
     },
@@ -18652,7 +18712,7 @@
       ]
     },
     "6515": {
-      "route": "Rīga - Sloka",
+      "route": "Rīga - Tukums 2",
       "schedule": [
         {
           "station": "Rīga",
@@ -18728,7 +18788,31 @@
         },
         {
           "station": "Sloka",
-          "arrival": "13:20"
+          "departure": "13:21"
+        },
+        {
+          "station": "Kūdra",
+          "departure": "13:26"
+        },
+        {
+          "station": "Ķemeri",
+          "departure": "13:32"
+        },
+        {
+          "station": "Smārde",
+          "departure": "13:39"
+        },
+        {
+          "station": "Milzkalne",
+          "departure": "13:44"
+        },
+        {
+          "station": "Tukums 1",
+          "departure": "13:49"
+        },
+        {
+          "station": "Tukums 2",
+          "arrival": "13:53"
         }
       ]
     },
@@ -18838,7 +18922,7 @@
       ]
     },
     "6517": {
-      "route": "Rīga - Sloka",
+      "route": "Rīga - Tukums 2",
       "schedule": [
         {
           "station": "Rīga",
@@ -18914,13 +18998,61 @@
         },
         {
           "station": "Sloka",
-          "arrival": "14:20"
+          "departure": "14:21"
+        },
+        {
+          "station": "Kūdra",
+          "departure": "14:26"
+        },
+        {
+          "station": "Ķemeri",
+          "departure": "14:32"
+        },
+        {
+          "station": "Smārde",
+          "departure": "14:39"
+        },
+        {
+          "station": "Milzkalne",
+          "departure": "14:44"
+        },
+        {
+          "station": "Tukums 1",
+          "departure": "14:49"
+        },
+        {
+          "station": "Tukums 2",
+          "arrival": "14:53"
         }
       ]
     },
     "6518": {
-      "route": "Sloka - Rīga",
+      "route": "Tukums 2 - Rīga",
       "schedule": [
+        {
+          "station": "Tukums 2",
+          "departure": "10:09"
+        },
+        {
+          "station": "Tukums 1",
+          "departure": "10:14"
+        },
+        {
+          "station": "Milzkalne",
+          "departure": "10:18"
+        },
+        {
+          "station": "Smārde",
+          "departure": "10:23"
+        },
+        {
+          "station": "Ķemeri",
+          "departure": "10:30"
+        },
+        {
+          "station": "Kūdra",
+          "departure": "10:34"
+        },
         {
           "station": "Sloka",
           "departure": "10:39"
@@ -19000,7 +19132,7 @@
       ]
     },
     "6519": {
-      "route": "Rīga - Sloka",
+      "route": "Rīga - Tukums 2",
       "schedule": [
         {
           "station": "Rīga",
@@ -19076,13 +19208,61 @@
         },
         {
           "station": "Sloka",
-          "arrival": "15:20"
+          "departure": "15:21"
+        },
+        {
+          "station": "Kūdra",
+          "departure": "15:26"
+        },
+        {
+          "station": "Ķemeri",
+          "departure": "15:32"
+        },
+        {
+          "station": "Smārde",
+          "departure": "15:39"
+        },
+        {
+          "station": "Milzkalne",
+          "departure": "15:44"
+        },
+        {
+          "station": "Tukums 1",
+          "departure": "15:49"
+        },
+        {
+          "station": "Tukums 2",
+          "arrival": "15:53"
         }
       ]
     },
     "6520": {
-      "route": "Sloka - Rīga",
+      "route": "Tukums 2 - Rīga",
       "schedule": [
+        {
+          "station": "Tukums 2",
+          "departure": "11:09"
+        },
+        {
+          "station": "Tukums 1",
+          "departure": "11:14"
+        },
+        {
+          "station": "Milzkalne",
+          "departure": "11:18"
+        },
+        {
+          "station": "Smārde",
+          "departure": "11:23"
+        },
+        {
+          "station": "Ķemeri",
+          "departure": "11:30"
+        },
+        {
+          "station": "Kūdra",
+          "departure": "11:34"
+        },
         {
           "station": "Sloka",
           "departure": "11:39"
@@ -19267,8 +19447,16 @@
       ]
     },
     "6522": {
-      "route": "Sloka - Rīga",
+      "route": "Ķemeri - Rīga",
       "schedule": [
+        {
+          "station": "Ķemeri",
+          "departure": "12:30"
+        },
+        {
+          "station": "Kūdra",
+          "departure": "12:34"
+        },
         {
           "station": "Sloka",
           "departure": "12:39"
@@ -19348,8 +19536,32 @@
       ]
     },
     "6524": {
-      "route": "Sloka - Rīga",
+      "route": "Tukums 2 - Rīga",
       "schedule": [
+        {
+          "station": "Tukums 2",
+          "departure": "13:09"
+        },
+        {
+          "station": "Tukums 1",
+          "departure": "13:14"
+        },
+        {
+          "station": "Milzkalne",
+          "departure": "13:18"
+        },
+        {
+          "station": "Smārde",
+          "departure": "13:23"
+        },
+        {
+          "station": "Ķemeri",
+          "departure": "13:30"
+        },
+        {
+          "station": "Kūdra",
+          "departure": "13:34"
+        },
         {
           "station": "Sloka",
           "departure": "13:39"
@@ -19494,8 +19706,32 @@
       ]
     },
     "6526": {
-      "route": "Sloka - Rīga",
+      "route": "Tukums 2 - Rīga",
       "schedule": [
+        {
+          "station": "Tukums 2",
+          "departure": "14:09"
+        },
+        {
+          "station": "Tukums 1",
+          "departure": "14:14"
+        },
+        {
+          "station": "Milzkalne",
+          "departure": "14:18"
+        },
+        {
+          "station": "Smārde",
+          "departure": "14:23"
+        },
+        {
+          "station": "Ķemeri",
+          "departure": "14:30"
+        },
+        {
+          "station": "Kūdra",
+          "departure": "14:34"
+        },
         {
           "station": "Sloka",
           "departure": "14:39"
@@ -19575,8 +19811,32 @@
       ]
     },
     "6528": {
-      "route": "Sloka - Rīga",
+      "route": "Tukums 2 - Rīga",
       "schedule": [
+        {
+          "station": "Tukums 2",
+          "departure": "15:09"
+        },
+        {
+          "station": "Tukums 1",
+          "departure": "15:14"
+        },
+        {
+          "station": "Milzkalne",
+          "departure": "15:18"
+        },
+        {
+          "station": "Smārde",
+          "departure": "15:23"
+        },
+        {
+          "station": "Ķemeri",
+          "departure": "15:30"
+        },
+        {
+          "station": "Kūdra",
+          "departure": "15:34"
+        },
         {
           "station": "Sloka",
           "departure": "15:39"
@@ -19725,8 +19985,12 @@
       ]
     },
     "6530": {
-      "route": "Tukums 1 - Rīga",
+      "route": "Tukums 2 - Rīga",
       "schedule": [
+        {
+          "station": "Tukums 2",
+          "departure": "16:09"
+        },
         {
           "station": "Tukums 1",
           "departure": "16:14"
@@ -21220,302 +21484,6 @@
         {
           "station": "Tukums 2",
           "arrival": "01:04"
-        }
-      ]
-    },
-    "6561": {
-      "route": "Ķemeri - Tukums 2",
-      "schedule": [
-        {
-          "station": "Ķemeri",
-          "departure": "10:49"
-        },
-        {
-          "station": "Smārde",
-          "departure": "10:56"
-        },
-        {
-          "station": "Milzkalne",
-          "departure": "11:01"
-        },
-        {
-          "station": "Tukums 1",
-          "departure": "11:06"
-        },
-        {
-          "station": "Tukums 2",
-          "arrival": "11:10"
-        }
-      ]
-    },
-    "6562": {
-      "route": "Tukums 2 - Ķemeri",
-      "schedule": [
-        {
-          "station": "Tukums 2",
-          "departure": "10:19"
-        },
-        {
-          "station": "Tukums 1",
-          "departure": "10:24"
-        },
-        {
-          "station": "Milzkalne",
-          "departure": "10:28"
-        },
-        {
-          "station": "Smārde",
-          "departure": "10:33"
-        },
-        {
-          "station": "Ķemeri",
-          "arrival": "10:40"
-        }
-      ]
-    },
-    "6563": {
-      "route": "Ķemeri - Tukums 2",
-      "schedule": [
-        {
-          "station": "Ķemeri",
-          "departure": "11:49"
-        },
-        {
-          "station": "Smārde",
-          "departure": "11:56"
-        },
-        {
-          "station": "Milzkalne",
-          "departure": "12:01"
-        },
-        {
-          "station": "Tukums 1",
-          "departure": "12:06"
-        },
-        {
-          "station": "Tukums 2",
-          "arrival": "12:10"
-        }
-      ]
-    },
-    "6564": {
-      "route": "Tukums 2 - Ķemeri",
-      "schedule": [
-        {
-          "station": "Tukums 2",
-          "departure": "11:19"
-        },
-        {
-          "station": "Tukums 1",
-          "departure": "11:24"
-        },
-        {
-          "station": "Milzkalne",
-          "departure": "11:28"
-        },
-        {
-          "station": "Smārde",
-          "departure": "11:33"
-        },
-        {
-          "station": "Ķemeri",
-          "arrival": "11:40"
-        }
-      ]
-    },
-    "6565": {
-      "route": "Ķemeri - Tukums 2",
-      "schedule": [
-        {
-          "station": "Ķemeri",
-          "departure": "12:49"
-        },
-        {
-          "station": "Smārde",
-          "departure": "12:56"
-        },
-        {
-          "station": "Milzkalne",
-          "departure": "13:01"
-        },
-        {
-          "station": "Tukums 1",
-          "departure": "13:06"
-        },
-        {
-          "station": "Tukums 2",
-          "arrival": "13:10"
-        }
-      ]
-    },
-    "6566": {
-      "route": "Tukums 2 - Ķemeri",
-      "schedule": [
-        {
-          "station": "Tukums 2",
-          "departure": "12:19"
-        },
-        {
-          "station": "Tukums 1",
-          "departure": "12:24"
-        },
-        {
-          "station": "Milzkalne",
-          "departure": "12:28"
-        },
-        {
-          "station": "Smārde",
-          "departure": "12:33"
-        },
-        {
-          "station": "Ķemeri",
-          "arrival": "12:40"
-        }
-      ]
-    },
-    "6567": {
-      "route": "Ķemeri - Tukums 2",
-      "schedule": [
-        {
-          "station": "Ķemeri",
-          "departure": "13:49"
-        },
-        {
-          "station": "Smārde",
-          "departure": "13:56"
-        },
-        {
-          "station": "Milzkalne",
-          "departure": "14:01"
-        },
-        {
-          "station": "Tukums 1",
-          "departure": "14:06"
-        },
-        {
-          "station": "Tukums 2",
-          "arrival": "14:10"
-        }
-      ]
-    },
-    "6568": {
-      "route": "Tukums 2 - Ķemeri",
-      "schedule": [
-        {
-          "station": "Tukums 2",
-          "departure": "13:19"
-        },
-        {
-          "station": "Tukums 1",
-          "departure": "13:24"
-        },
-        {
-          "station": "Milzkalne",
-          "departure": "13:28"
-        },
-        {
-          "station": "Smārde",
-          "departure": "13:33"
-        },
-        {
-          "station": "Ķemeri",
-          "arrival": "13:40"
-        }
-      ]
-    },
-    "6569": {
-      "route": "Ķemeri - Tukums 2",
-      "schedule": [
-        {
-          "station": "Ķemeri",
-          "departure": "14:49"
-        },
-        {
-          "station": "Smārde",
-          "departure": "14:56"
-        },
-        {
-          "station": "Milzkalne",
-          "departure": "15:01"
-        },
-        {
-          "station": "Tukums 1",
-          "departure": "15:06"
-        },
-        {
-          "station": "Tukums 2",
-          "arrival": "15:10"
-        }
-      ]
-    },
-    "6570": {
-      "route": "Tukums 2 - Ķemeri",
-      "schedule": [
-        {
-          "station": "Tukums 2",
-          "departure": "14:19"
-        },
-        {
-          "station": "Tukums 1",
-          "departure": "14:24"
-        },
-        {
-          "station": "Milzkalne",
-          "departure": "14:28"
-        },
-        {
-          "station": "Smārde",
-          "departure": "14:33"
-        },
-        {
-          "station": "Ķemeri",
-          "arrival": "14:40"
-        }
-      ]
-    },
-    "6571": {
-      "route": "Ķemeri - Tukums 1",
-      "schedule": [
-        {
-          "station": "Ķemeri",
-          "departure": "15:49"
-        },
-        {
-          "station": "Smārde",
-          "departure": "15:56"
-        },
-        {
-          "station": "Milzkalne",
-          "departure": "16:01"
-        },
-        {
-          "station": "Tukums 1",
-          "arrival": "16:10"
-        }
-      ]
-    },
-    "6572": {
-      "route": "Tukums 2 - Ķemeri",
-      "schedule": [
-        {
-          "station": "Tukums 2",
-          "departure": "15:19"
-        },
-        {
-          "station": "Tukums 1",
-          "departure": "15:24"
-        },
-        {
-          "station": "Milzkalne",
-          "departure": "15:28"
-        },
-        {
-          "station": "Smārde",
-          "departure": "15:33"
-        },
-        {
-          "station": "Ķemeri",
-          "arrival": "15:40"
         }
       ]
     },
