@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17 14:01:07",
+  "updated": "2026-12-18 02:01:08",
   "trainNumbers": {
     "702": {
       "route": "Rīga - Daugavpils",
@@ -3067,8 +3067,12 @@
       ]
     },
     "895": {
-      "route": "Daugavpils - Rīga",
+      "route": "Turmanta - Rīga",
       "schedule": [
+        {
+          "station": "Turmanta",
+          "departure": "19:43"
+        },
         {
           "station": "Daugavpils",
           "departure": "20:18"
