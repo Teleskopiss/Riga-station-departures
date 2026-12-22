@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22 02:01:12",
+  "updated": "2026-12-22 14:01:14",
   "trainNumbers": {
     "702": {
       "route": "Rīga - Daugavpils",
@@ -4704,7 +4704,7 @@
         }
       ]
     },
-    "6127": {
+    "6129": {
       "route": "Carnikava - Rīga",
       "schedule": [
         {
@@ -4933,8 +4933,12 @@
       ]
     },
     "6135": {
-      "route": "Garupe - Carnikava",
+      "route": "Carnikava - Rīga",
       "schedule": [
+        {
+          "station": "Carnikava",
+          "departure": "13:44"
+        },
         {
           "station": "Garupe",
           "departure": "13:47"
@@ -4981,11 +4985,7 @@
         },
         {
           "station": "Rīga",
-          "departure": "14:23"
-        },
-        {
-          "station": "Carnikava",
-          "arrival": "13:04"
+          "arrival": "14:23"
         }
       ]
     },
