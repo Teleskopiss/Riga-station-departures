@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23 02:01:11",
+  "updated": "2026-12-23 14:01:11",
   "trainNumbers": {
     "702": {
       "route": "Rīga - Daugavpils",
@@ -1074,8 +1074,8 @@
         }
       ]
     },
-    "816": {
-      "route": "Rīga - Madona",
+    "820": {
+      "route": "Rīga - Gulbene",
       "schedule": [
         {
           "station": "Rīga",
@@ -1123,7 +1123,19 @@
         },
         {
           "station": "Madona",
-          "arrival": "21:24"
+          "departure": "21:25"
+        },
+        {
+          "station": "Cesvaine",
+          "departure": "21:38"
+        },
+        {
+          "station": "Jaungulbene",
+          "departure": "21:57"
+        },
+        {
+          "station": "Gulbene",
+          "arrival": "22:12"
         }
       ]
     },
@@ -1453,55 +1465,6 @@
         }
       ]
     },
-    "832": {
-      "route": "Rīga - Sigulda",
-      "schedule": [
-        {
-          "station": "Rīga",
-          "departure": "09:30"
-        },
-        {
-          "station": "Zemitāni",
-          "departure": "09:39"
-        },
-        {
-          "station": "Čiekurkalns",
-          "departure": "09:44"
-        },
-        {
-          "station": "Šmerlis",
-          "departure": "09:47"
-        },
-        {
-          "station": "Jugla",
-          "departure": "09:51"
-        },
-        {
-          "station": "Garkalne",
-          "departure": "10:02"
-        },
-        {
-          "station": "Krievupe",
-          "departure": "10:10"
-        },
-        {
-          "station": "Vangaži",
-          "departure": "10:16"
-        },
-        {
-          "station": "Inčukalns",
-          "departure": "10:23"
-        },
-        {
-          "station": "Egļupe",
-          "departure": "10:28"
-        },
-        {
-          "station": "Sigulda",
-          "arrival": "10:38"
-        }
-      ]
-    },
     "833": {
       "route": "Sigulda - Rīga",
       "schedule": [
@@ -1548,6 +1511,55 @@
         {
           "station": "Rīga",
           "arrival": "13:36"
+        }
+      ]
+    },
+    "834": {
+      "route": "Rīga - Sigulda",
+      "schedule": [
+        {
+          "station": "Rīga",
+          "departure": "11:00"
+        },
+        {
+          "station": "Zemitāni",
+          "departure": "11:09"
+        },
+        {
+          "station": "Čiekurkalns",
+          "departure": "11:14"
+        },
+        {
+          "station": "Šmerlis",
+          "departure": "11:17"
+        },
+        {
+          "station": "Jugla",
+          "departure": "11:21"
+        },
+        {
+          "station": "Garkalne",
+          "departure": "11:32"
+        },
+        {
+          "station": "Krievupe",
+          "departure": "11:40"
+        },
+        {
+          "station": "Vangaži",
+          "departure": "11:46"
+        },
+        {
+          "station": "Inčukalns",
+          "departure": "11:53"
+        },
+        {
+          "station": "Egļupe",
+          "departure": "11:58"
+        },
+        {
+          "station": "Sigulda",
+          "arrival": "12:08"
         }
       ]
     },
@@ -2538,6 +2550,148 @@
         {
           "station": "Valmiera",
           "arrival": "08:50"
+        }
+      ]
+    },
+    "863": {
+      "route": "Valmiera - Rīga",
+      "schedule": [
+        {
+          "station": "Valmiera",
+          "departure": "18:11"
+        },
+        {
+          "station": "Lode",
+          "departure": "18:32"
+        },
+        {
+          "station": "Jāņamuiža",
+          "departure": "18:39"
+        },
+        {
+          "station": "Cēsis",
+          "departure": "18:46"
+        },
+        {
+          "station": "Līgatne",
+          "departure": "19:08"
+        },
+        {
+          "station": "Sigulda",
+          "departure": "19:17"
+        },
+        {
+          "station": "Egļupe",
+          "departure": "19:25"
+        },
+        {
+          "station": "Inčukalns",
+          "departure": "19:30"
+        },
+        {
+          "station": "Vangaži",
+          "departure": "19:36"
+        },
+        {
+          "station": "Garkalne",
+          "departure": "19:46"
+        },
+        {
+          "station": "Jugla",
+          "departure": "19:56"
+        },
+        {
+          "station": "Šmerlis",
+          "departure": "19:59"
+        },
+        {
+          "station": "Čiekurkalns",
+          "departure": "20:03"
+        },
+        {
+          "station": "Zemitāni",
+          "departure": "20:09"
+        },
+        {
+          "station": "Rīga",
+          "arrival": "20:18"
+        }
+      ]
+    },
+    "864": {
+      "route": "Rīga - Valmiera",
+      "schedule": [
+        {
+          "station": "Rīga",
+          "departure": "09:30"
+        },
+        {
+          "station": "Zemitāni",
+          "departure": "09:39"
+        },
+        {
+          "station": "Čiekurkalns",
+          "departure": "09:44"
+        },
+        {
+          "station": "Šmerlis",
+          "departure": "09:47"
+        },
+        {
+          "station": "Jugla",
+          "departure": "09:51"
+        },
+        {
+          "station": "Garkalne",
+          "departure": "10:02"
+        },
+        {
+          "station": "Krievupe",
+          "departure": "10:10"
+        },
+        {
+          "station": "Vangaži",
+          "departure": "10:16"
+        },
+        {
+          "station": "Inčukalns",
+          "departure": "10:23"
+        },
+        {
+          "station": "Egļupe",
+          "departure": "10:28"
+        },
+        {
+          "station": "Sigulda",
+          "departure": "10:38"
+        },
+        {
+          "station": "Līgatne",
+          "departure": "10:48"
+        },
+        {
+          "station": "Ieriķi",
+          "departure": "10:57"
+        },
+        {
+          "station": "Āraiši",
+          "departure": "11:08"
+        },
+        {
+          "station": "Cēsis",
+          "departure": "11:17"
+        },
+        {
+          "station": "Jāņamuiža",
+          "departure": "11:23"
+        },
+        {
+          "station": "Lode",
+          "departure": "11:31"
+        },
+        {
+          "station": "Valmiera",
+          "arrival": "11:44"
         }
       ]
     },
