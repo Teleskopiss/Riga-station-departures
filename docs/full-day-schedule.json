@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27 02:00:27",
+  "updated": "2026-12-27 14:00:24",
   "trainNumbers": {
     "702": {
       "route": "Rīga - Daugavpils",
@@ -190,47 +190,6 @@
         }
       ]
     },
-    "721": {
-      "route": "Rīga - Liepāja",
-      "schedule": [
-        {
-          "station": "Rīga",
-          "departure": "08:49"
-        },
-        {
-          "station": "Torņakalns",
-          "departure": "08:56"
-        },
-        {
-          "station": "Olaine",
-          "departure": "09:12"
-        },
-        {
-          "station": "Jelgava",
-          "departure": "09:32"
-        },
-        {
-          "station": "Dobele",
-          "departure": "09:54"
-        },
-        {
-          "station": "Biksti",
-          "departure": "10:11"
-        },
-        {
-          "station": "Saldus",
-          "departure": "10:38"
-        },
-        {
-          "station": "Skrunda",
-          "departure": "11:02"
-        },
-        {
-          "station": "Liepāja",
-          "arrival": "11:58"
-        }
-      ]
-    },
     "722": {
       "route": "Liepāja - Rīga",
       "schedule": [
@@ -265,6 +224,88 @@
         {
           "station": "Rīga",
           "arrival": "21:12"
+        }
+      ]
+    },
+    "723": {
+      "route": "Rīga - Liepāja",
+      "schedule": [
+        {
+          "station": "Rīga",
+          "departure": "13:49"
+        },
+        {
+          "station": "Torņakalns",
+          "departure": "13:56"
+        },
+        {
+          "station": "Olaine",
+          "departure": "14:12"
+        },
+        {
+          "station": "Jelgava",
+          "departure": "14:30"
+        },
+        {
+          "station": "Dobele",
+          "departure": "14:52"
+        },
+        {
+          "station": "Biksti",
+          "departure": "15:09"
+        },
+        {
+          "station": "Saldus",
+          "departure": "15:36"
+        },
+        {
+          "station": "Skrunda",
+          "departure": "16:00"
+        },
+        {
+          "station": "Liepāja",
+          "arrival": "16:56"
+        }
+      ]
+    },
+    "725": {
+      "route": "Rīga - Liepāja",
+      "schedule": [
+        {
+          "station": "Rīga",
+          "departure": "18:20"
+        },
+        {
+          "station": "Torņakalns",
+          "departure": "18:27"
+        },
+        {
+          "station": "Olaine",
+          "departure": "18:43"
+        },
+        {
+          "station": "Jelgava",
+          "departure": "19:05"
+        },
+        {
+          "station": "Dobele",
+          "departure": "19:27"
+        },
+        {
+          "station": "Biksti",
+          "departure": "19:45"
+        },
+        {
+          "station": "Saldus",
+          "departure": "20:12"
+        },
+        {
+          "station": "Skrunda",
+          "departure": "20:36"
+        },
+        {
+          "station": "Liepāja",
+          "arrival": "21:32"
         }
       ]
     },
@@ -520,6 +561,128 @@
         {
           "station": "Zilupe",
           "arrival": "12:25"
+        }
+      ]
+    },
+    "805": {
+      "route": "Gulbene - Rīga",
+      "schedule": [
+        {
+          "station": "Gulbene",
+          "departure": "17:49"
+        },
+        {
+          "station": "Jaungulbene",
+          "departure": "18:07"
+        },
+        {
+          "station": "Cesvaine",
+          "departure": "18:26"
+        },
+        {
+          "station": "Madona",
+          "departure": "18:40"
+        },
+        {
+          "station": "Mārciena",
+          "departure": "18:53"
+        },
+        {
+          "station": "Kalsnava",
+          "departure": "19:00"
+        },
+        {
+          "station": "Jaunkalsnava",
+          "departure": "19:07"
+        },
+        {
+          "station": "Pļaviņas",
+          "departure": "19:25"
+        },
+        {
+          "station": "Koknese",
+          "departure": "19:40"
+        },
+        {
+          "station": "Aizkraukle",
+          "departure": "19:51"
+        },
+        {
+          "station": "Lielvārde",
+          "departure": "20:15"
+        },
+        {
+          "station": "Ogre",
+          "departure": "20:28"
+        },
+        {
+          "station": "Jāņavārti",
+          "departure": "20:50"
+        },
+        {
+          "station": "Rīga",
+          "arrival": "20:59"
+        }
+      ]
+    },
+    "806": {
+      "route": "Rīga - Gulbene",
+      "schedule": [
+        {
+          "station": "Rīga",
+          "departure": "08:31"
+        },
+        {
+          "station": "Jāņavārti",
+          "departure": "08:41"
+        },
+        {
+          "station": "Ogre",
+          "departure": "09:05"
+        },
+        {
+          "station": "Lielvārde",
+          "departure": "09:18"
+        },
+        {
+          "station": "Aizkraukle",
+          "departure": "09:41"
+        },
+        {
+          "station": "Koknese",
+          "departure": "09:52"
+        },
+        {
+          "station": "Pļaviņas",
+          "departure": "10:08"
+        },
+        {
+          "station": "Jaunkalsnava",
+          "departure": "10:25"
+        },
+        {
+          "station": "Kalsnava",
+          "departure": "10:32"
+        },
+        {
+          "station": "Mārciena",
+          "departure": "10:39"
+        },
+        {
+          "station": "Madona",
+          "departure": "10:53"
+        },
+        {
+          "station": "Cesvaine",
+          "departure": "11:06"
+        },
+        {
+          "station": "Jaungulbene",
+          "departure": "11:25"
+        },
+        {
+          "station": "Gulbene",
+          "arrival": "11:40"
         }
       ]
     },
@@ -2590,6 +2753,71 @@
         {
           "station": "Valmiera",
           "arrival": "21:48"
+        }
+      ]
+    },
+    "870": {
+      "route": "Rīga - Valmiera",
+      "schedule": [
+        {
+          "station": "Rīga",
+          "departure": "20:30"
+        },
+        {
+          "station": "Zemitāni",
+          "departure": "20:39"
+        },
+        {
+          "station": "Čiekurkalns",
+          "departure": "20:44"
+        },
+        {
+          "station": "Šmerlis",
+          "departure": "20:47"
+        },
+        {
+          "station": "Jugla",
+          "departure": "20:51"
+        },
+        {
+          "station": "Garkalne",
+          "departure": "21:02"
+        },
+        {
+          "station": "Krievupe",
+          "departure": "21:10"
+        },
+        {
+          "station": "Vangaži",
+          "departure": "21:16"
+        },
+        {
+          "station": "Inčukalns",
+          "departure": "21:23"
+        },
+        {
+          "station": "Egļupe",
+          "departure": "21:28"
+        },
+        {
+          "station": "Sigulda",
+          "departure": "21:38"
+        },
+        {
+          "station": "Līgatne",
+          "departure": "21:48"
+        },
+        {
+          "station": "Cēsis",
+          "departure": "22:10"
+        },
+        {
+          "station": "Lode",
+          "departure": "22:23"
+        },
+        {
+          "station": "Valmiera",
+          "arrival": "22:36"
         }
       ]
     },
